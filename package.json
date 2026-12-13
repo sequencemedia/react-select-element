@@ -48,8 +48,8 @@
     "@babel/register": "7.29.7",
     "@chromatic-com/storybook": "^5.6.1",
     "@eslint-react/eslint-plugin": "5.30.2",
-    "@sequencemedia/eslint-config-standard": "0.4.14",
-    "@sequencemedia/eslint-config-typescript": "0.2.31",
+    "@sequencemedia/eslint-config-standard": "0.4.15",
+    "@sequencemedia/eslint-config-typescript": "0.2.32",
     "@storybook/addon-links": "^11.0.5",
     "@storybook/addon-webpack5-compiler-babel": "^4.0.1",
     "@storybook/react-webpack5": "^11.0.5",
@@ -66,7 +66,7 @@
     "prop-types": "^15.8.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "storybook": "^11.0.5"
   },
   "overrides": {
